@@ -1,7 +1,6 @@
 CS & Stats @ UIUC
 
-- Currently working on healthcare/applied ML (OSS Dev @ PyHealth) and AI systems (Intern @ Keiji AI).
-- Interested in scaling AI systems and safety
+- Interested in ML systems
 - Portfolio: [joshuxchn.com](https://joshuxchn.com)
 
 <picture>
